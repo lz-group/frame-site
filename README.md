@@ -6,4 +6,4 @@ Publish only after Darius's OK in his own words (relayed by CoS):
 2. Push this folder to main.
 3. Repo Settings > Pages > Source: Deploy from a branch > main / (root).
 4. URLs become: https://lz-group.github.io/frame-site/ , .../support.html , .../privacy.html
-5. Confirm support+frame@lzgroupllc.com delivers BEFORE entering the Support URL in App Store Connect.
+5. Confirm frame@lzgroupllc.com delivers BEFORE entering the Support URL in App Store Connect.
